@@ -7,6 +7,7 @@
 - [[osgEarth|https://www.osgearth.org]] is optional; if osgEarth is not found the [[plugin for osgEarth|PluginOsgEarth]] is disabled
   - Versions 2.8 or later
 - [[log4cplus|https://sourceforge.net/p/log4cplus/wiki/Home/]] is optional; without log4cplus the [[plugin|PluginLog4cplus]] is disabled
+- [[osgQt|https://github.com/openscenegraph/osgQt]] is optional; if it's available the [[OSG plugin|PluginOSG]] will support the types added by osgQt.
 
 ## Compilers
 A compiler with C++11 support is required to build SGI. 
