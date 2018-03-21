@@ -1,5 +1,8 @@
 # Requirements
 
+- [[CMake|https://www.cmake.org]] Version 3.8.x or higher
+- C/C++ compiler with C++11 support
+- Windows, Linux (X11) or macOS
 - Qt5 framework is required for the UI of SGI
 - [[OpenSceneGraph|https://www.openscenegraph.org]] is required
   - Version 3.4.x and Version 3.5.x should be working out-of-the-box
