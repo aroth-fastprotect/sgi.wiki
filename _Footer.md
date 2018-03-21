@@ -1,0 +1,1 @@
+Copyright 2012-2018 [[FAST Protect GmbH|https://www.fastprotect.net]], Andreas Roth
