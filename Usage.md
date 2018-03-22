@@ -7,6 +7,8 @@ selecting *"Object info..."*. This opens the SceneGraphDialog which shows the se
 a textual representation of the object on the right. The tree also contain several *"global"* objects, like the
 global application object or some useful singleton objects (like *osgDB::Registry*).
 
+For OSG application you can press the **I** key to get the object under the mouse cursor when the OSG view has the keyboard focus. This opens the result of the intersection visitor and lists all object under the mouse cursor. Using this tool allows you to easily determine which osg::Node or osg::Drawable is responsible for the shape you seen on screen.
+
 ## Notes
 SGI is indented as debugging tool. Using SGI to manipulate any data during the runtime of an
 application might cause data corruption, instability or even crashes.
